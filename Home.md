@@ -8,4 +8,6 @@ This is a command-line utility.  To install this utility, run:
 npm install -g xlf2xlf
 ```
 
-This will install the utility globally so that it can be run from any location. The executable installed by this module is `translate-xlf`.
+This will install the utility globally so that it can be run from any location. The executable installed by this module is `xlf2xlf`.
+
+## Parameters
