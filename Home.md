@@ -20,5 +20,5 @@ This will install the utility globally so that it can be run from any location. 
 
 ### Optional
 - `c` (alias: `comment`) - Indicates if an XML comment should be prepended to the output file. **Default: true**;
-- `r` (alias: `rate`) - Sets the rate limit for requests. **Default: 333ms** (the value is based on https://github.com/SGrondin/bottleneck#readme);
+- `r` (alias: `rate`) - Sets the rate limit for requests. **Default: 0** (the value should base on https://github.com/SGrondin/bottleneck#readme suggestions);
 - `s` (alias: `skip`) - Skips translating and adds only target tag with boilerplate text. **Default: false**;
