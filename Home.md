@@ -10,4 +10,15 @@ npm install -g xlf2xlf
 
 This will install the utility globally so that it can be run from any location. The executable installed by this module is `xlf2xlf`.
 
-## Parameters
+## Options
+
+### Mandatory
+- `i` (alias: `in`) - The input .xlf file to translate;
+- `o` (alias: `out`) - The name of the translated output file;
+- `f` (alias: `from`) - The language code of the input file;
+- `t` (alias: `to`) - The language code to translate to;
+
+### Optional
+- `c` (alias: `comment`) - Indicates if an XML comment should be prepended to the output file. **Default: true**;
+- `r` (alias: `rate`) - Sets the rate limit for requests. **Default: 333ms** (the value is based on https://github.com/SGrondin/bottleneck#readme);
+- `s` (alias: `skip`) - Skips translating and adds only target tag with boilerplate text. **Default: false**;
